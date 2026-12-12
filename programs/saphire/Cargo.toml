@@ -35,6 +35,7 @@ solana-keypair = "3"
 solana-message = "4"
 solana-signer = "3"
 solana-transaction = "4"
+saphire-sdk = { path = "../../crates/saphire-sdk" }
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
